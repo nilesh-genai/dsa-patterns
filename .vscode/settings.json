@@ -1,0 +1,13 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 4,
+
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.DS_Store": true
+  },
+
+  "python.defaultInterpreterPath": "python3",
+
+  "java.configuration.updateBuildConfiguration": "automatic"
+}
