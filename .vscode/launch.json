@@ -3,6 +3,34 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Solution",
+            "request": "launch",
+            "mainClass": "ContigousArray.Solution",
+            "projectName": "dsa-patterns_8969cb2e"
+        },
+        {
+            "type": "java",
+            "name": "Solution",
+            "request": "launch",
+            "mainClass": "sumofArrK.Solution",
+            "projectName": "dsa-patterns_8969cb2e"
+        },
+        {
+            "type": "java",
+            "name": "Soltion",
+            "request": "launch",
+            "mainClass": "rangeSumQueary.Soltion",
+            "projectName": "dsa-patterns_8969cb2e"
+        },
+        {
+            "type": "java",
+            "name": "Solution",
+            "request": "launch",
+            "mainClass": "runningsumof1darray.Solution",
+            "projectName": "dsa-patterns_8969cb2e"
+        },
+        {
+            "type": "java",
             "name": "a",
             "request": "launch",
             "mainClass": "a",
