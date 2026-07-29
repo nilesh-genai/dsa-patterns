@@ -3,6 +3,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Maximumsum",
+            "request": "launch",
+            "mainClass": "Maximumsum",
+            "projectName": "dsa-patterns_8969cb2e"
+        },
+        {
+            "type": "java",
             "name": "TwoSum",
             "request": "launch",
             "mainClass": "TwoSum",
